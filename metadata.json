@@ -1,0 +1,4 @@
+{
+  "name": "QuickShare QR & AI",
+  "description": "Upload any file to generate a scan-to-download QR code. Uses Gemini AI to automatically summarize text documents for the recipient."
+}
